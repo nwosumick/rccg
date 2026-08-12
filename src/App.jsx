@@ -15,6 +15,7 @@ import Navbar from './components/Navbar'
 import Sermons from "./pages/Sermons"
 import SermonDetails from './pages/SermonDetails'
 import Prayer from './pages/Prayer'
+import BiblePlan from './pages/BiblePlan'
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -43,6 +44,7 @@ const App = () => {
         <Route path='/give' element={<Give />} />
         <Route path='/prayer' element={<Prayer />} />
         <Route path='/sermons/:id' element={<SermonDetails />} />
+        <Route path='/bible-plan' element={<BiblePlan />} />
 
 
       </Routes>

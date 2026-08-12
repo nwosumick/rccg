@@ -212,7 +212,6 @@ const Footer = () => {
             <div className="mt-7 space-y-4">
 
               {/* Prayer Request */}
-
               <NavLink
                 to="/Prayer"
                 className="group flex items-center gap-3 rounded-xl border border-[#D4AF37]/20 bg-[#D4AF37]/5 p-4 transition duration-300 hover:border-[#D4AF37]/50 hover:bg-[#D4AF37]/10"
@@ -279,6 +278,17 @@ const Footer = () => {
                   size={14}
                   className="opacity-0 transition group-hover:translate-x-1 group-hover:opacity-100"
                 />
+              </NavLink>
+
+              {/* Bible Reading Plan */}
+
+              <NavLink
+                to="/bible-plan"
+                className="text-gray-400 transition hover:text-[#D4AF37]"
+              >
+                Bible Reading Plan
+
+                <FiArrowRight size={14} className="inline-flex opacity-0 transition hover:translate-x-1 hover:opacity-100" />
               </NavLink>
 
             </div>

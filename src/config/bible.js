@@ -1,0 +1,1 @@
+export const BIBLE_ID = "de4e12af7f28f599-01";
