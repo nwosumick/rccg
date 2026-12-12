@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { NavLink } from "react-router-dom";
 import { FiArrowRight, FiCheck } from "react-icons/fi";
 
-import church from "../assets/Images/church.jpg"; 
+import building from "../assets/Images/building.jpg";
 
 const AboutPreview = () => {
 
@@ -35,7 +35,7 @@ const AboutPreview = () => {
             <div className="absolute -left-5 -top-5 h-full w-full rounded-[35px] border-2 border-[#D4AF37]/30"></div>
 
             <img
-              src={church}
+              src={building}
               alt="RCCG Divine Assembly"
               className="relative z-10 h-[620px] w-full rounded-[30px] object-cover shadow-[0_30px_70px_rgba(0,0,0,.15)]"
             />

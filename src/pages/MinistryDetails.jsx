@@ -24,11 +24,11 @@ const ministries = {
     description:
       "Our Children's Ministry exists to help every child know Jesus, grow in God's Word and build a strong foundation of faith through Bible teaching, worship, prayer and exciting activities.",
 
-    leader: "Pastor John Doe",
+    leader: "Dcns Bukky Oladejo",
 
     email: "children@rccgdivineassembly.org",
 
-    phone: "+234 800 000 0000",
+    phone: "+234 8026003650",
 
     meeting: "Every Sunday",
 
@@ -130,11 +130,11 @@ const ministries = {
     description:
       "A ministry committed to standing in the gap through prayer and intercession.",
 
-    leader: "Prayer Coordinator",
+    leader: "Pastor Bamidele",
 
     email: "prayer@rccgdivineassembly.org",
 
-    phone: "+234 800 444 4444",
+    phone: "+234 70 382 738 18",
 
     meeting: "Every Friday",
 
@@ -174,19 +174,19 @@ const ministries = {
     ],
   },
 
-  outreach: {
-    title: "Outreach Ministry",
+  Evangelism: {
+    title: "Evangelism Ministry",
 
     hero: outreach,
 
     description:
       "Taking the Gospel beyond the church walls through evangelism and community outreach.",
 
-    leader: "Evangelism Coordinator",
+    leader: "Bro. Sunday Igbinoba",
 
     email: "outreach@rccgdivineassembly.org",
 
-    phone: "+234 800 666 6666",
+    phone: "+234 8068834786",
 
     meeting: "Last Saturday",
 
@@ -294,12 +294,12 @@ const MinistryDetails = () => {
                     Ministry Email
                   </p>
 
-                 <a
+                  <a
                     href={`mailto:${ministry.email}?subject=Enquiry about ${ministry.title}`}
-                   className="font-semibold text-blue-600 hover:underline"
-                 >
-                        {ministry.email}
-                 </a>
+                    className="font-semibold text-blue-600 hover:underline"
+                  >
+                    {ministry.email}
+                  </a>
                 </div>
               </div>
 
